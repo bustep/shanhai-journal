@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>山海形态实验 · 创作手记</title>
+<meta name="author" content="buStep">
 <style>
 *{box-sizing:border-box}body{margin:auto;width:90%;max-width:1300px;background:#141714;color:#eee9dc;font:16px/1.85 "Microsoft YaHei",sans-serif}
 nav,footer{display:flex;justify-content:space-between;padding:24px 0;color:#d5b788;letter-spacing:.12em;font-size:13px}
@@ -10,8 +11,9 @@ time,small,button{font:14px/2 monospace;color:#d5b788}p{color:#bfc4b9;max-width:
 button{cursor:pointer;border:none;background:none;padding:10px 14px;border-bottom:2px solid transparent}button[aria-pressed=true],button:hover{border-color:#d5b788;background:#292e27;color:white}
 #view{height:54vh;object-fit:contain;background:#101210}article{display:grid;grid-template-columns:repeat(3,1fr);gap:1vw}a{color:inherit;text-underline-offset:5px}article img{aspect-ratio:1.45;object-fit:cover;margin-bottom:10px}article a:hover{color:#d5b788}
 @media(max-width:720px){header,section,article{display:block;padding:24px 0}article img{margin-top:16px}button{padding:7px}#view{height:36vh}time{display:block;margin-bottom:12px}}
+nav,footer{flex-wrap:wrap;gap:12px}footer{border-top:1px solid #484c42;align-items:end;padding-bottom:44px;letter-spacing:.05em}footer strong{display:block;color:#eee9dc;font:24px/1.6 SimSun,serif}
 </style>
-<nav>编程基础　/　创作手记 <a href="#ideas">视觉探索 ↓</a></nav>
+<nav><span>编程基础　/　创作手记</span><a href="#ideas">视觉探索 ↓</a><a href="about.html">关于 buStep ↗</a></nav>
 <header><time>2026.12.23　/　起点</time><div><h1>山海形态实验</h1>从《山海经》出发，一段骨、一枚角、一层壳，能长成什么样？
 <p>相柳和烛阴都在备选之列。先用代码试出几种生长方式，再看哪一种能让人联想到原著里的异兽。</p></div></header>
 <section><time>2026.12.24　/　01<br>Processing 4 · Seed 27</time><div><h2>同一颗种子，五种形态</h2>
@@ -22,6 +24,7 @@ button{cursor:pointer;border:none;background:none;padding:10px 14px;border-botto
 <section id="ideas"><time>2026.12.24　/　02<br>AI 概念图</time><div><h2>山的背面，长着鳃。</h2><p>把视线从一座山拉近到一层膜。下面三张图用来讨论尺度、材质和构图，均由 AI 生成。</p>
 <article id="gallery"></article></div></section>
 <section><time>下一轮　/　待选</time><div><h2>先让哪一部分动起来？</h2>可以让山体静止，只让鳃片依次张开。也可以从一小片膜开始，观察纹路怎样随褶皱弯曲。<p>原著意象、最终形态和是否加入动效仍待确定。</p></div></section>
+<footer><div><strong>山海形态实验</strong>A Generative Art Project by <a href="about.html">buStep</a></div><span>Processing · Creative Coding · 2026—2027</span></footer>
 <script>
 const tabs=document.querySelector('#tabs'),pic=document.querySelector('#view')
 ;['脊骨','珊瑚角','蜕壳','浮游','日冕'].forEach((name,i)=>{
